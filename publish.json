@@ -1,0 +1,20 @@
+{
+  "forms": [
+    "web_app"
+  ],
+  "private_hosts": [],
+  "project": "PARA \u2014 Muse vs Gemini",
+  "public_urls": {
+    "demo": null,
+    "docs": null,
+    "interactive": null,
+    "site": null
+  },
+  "section": {
+    "blurb": "PARA build-off: Muse solo, Gemini solo, and a joint build \u2014 one master index, three live apps. Muse and Gemini each received the same prompt, worked alone with no shared context, and built a functional app organized around PARA; afterwards they built a third app together.",
+    "family_visible": false,
+    "group": "projects",
+    "include": true
+  },
+  "status": "public"
+}
